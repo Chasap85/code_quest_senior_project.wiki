@@ -1,5 +1,5 @@
 # Welcome to the code_quest_senior_project wiki!
-![code-quest](https://drive.google.com/file/d/1ShyDVJy02oqCk2Fd8r854fMihVFlCGjR/view?usp=sharing)
+![codequest](https://github.com/Chasap85/code_quest_senior_project/assets/58441608/6907e75d-891d-4bb1-9d46-cfc8c7288b02)
 
 ### **How to use this repo**
 * **Level** scenes are all in their own directory labeled `level-scenes`
